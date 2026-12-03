@@ -43,5 +43,89 @@
     "archiveBytesMatch": true,
     "gitBlobSha": "3c61a05c0c36c26890383081f35615c0d18ba26d",
     "limitations": "Reconstruction from register; live browser testing pending"
+  },
+  {
+    "id": "P06",
+    "path": "prototypes/P06-visual-notebook.html",
+    "status": "candidate",
+    "gitBlobSha": "3c10ef6c7225f156d45e96c84fae7bff3dedb421",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P07",
+    "path": "prototypes/P07-weekly-planner.html",
+    "status": "candidate",
+    "gitBlobSha": "14f4824abddb06c46fcb0aa39e6e0a7c6e7a40ac",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P08",
+    "path": "prototypes/P08-cycle-builder.html",
+    "status": "candidate",
+    "gitBlobSha": "5383291ceab884f84fb9fbbb2e40c0ec9ce066ab",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P09",
+    "path": "prototypes/P09-holiday-planner.html",
+    "status": "candidate",
+    "gitBlobSha": "ae3c90e0c7a0be6bc896d6a613bbf64cf0b3ca4d",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P10",
+    "path": "prototypes/P10-week-prescription.html",
+    "status": "candidate",
+    "gitBlobSha": "073bc9d9e0da57101009d8655cbf20a046b38bd7",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P11",
+    "path": "prototypes/P11-pb-reference.html",
+    "status": "candidate",
+    "gitBlobSha": "44fe9a4d19a953393bc4ddc848982c8bca422ca6",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P12",
+    "path": "prototypes/P12-pb-library.html",
+    "status": "candidate",
+    "gitBlobSha": "df80808a038279cbf56dfe2c1b473fa2abc163c7",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P13",
+    "path": "prototypes/P13-combined-weight.html",
+    "status": "candidate",
+    "gitBlobSha": "25998a2dd7c1b8ff5c2b8f4f7d1a68755707fc21",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P14",
+    "path": "prototypes/P14-strength-consolidation.html",
+    "status": "candidate",
+    "gitBlobSha": "99ec011c39eaed6aa94a07838f5fbe369103a505",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P15",
+    "path": "prototypes/P15-performance-analytics.html",
+    "status": "candidate",
+    "gitBlobSha": "4ace8831481421682a836e91f8536175282fdc63",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P16",
+    "path": "prototypes/P16-review-lab.html",
+    "status": "candidate",
+    "gitBlobSha": "81f1a28f379b9a27bb7aadd37909e41149193eda",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
+  },
+  {
+    "id": "P17",
+    "path": "prototypes/P17-offline-sync.html",
+    "status": "candidate",
+    "gitBlobSha": "ca6aad0c3e9b13f1bcb729173ea5d0ff1d221fee",
+    "limitations": "Simplified reconstruction; browser testing and separate archive pending"
   }
 ]
