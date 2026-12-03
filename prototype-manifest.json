@@ -34,5 +34,14 @@
     "archiveBytesMatch": true,
     "gitBlobSha": "3eedeaa32183482f812675955b93780696d6829e",
     "limitations": "Reconstruction from register; period selector added; browser tests pending"
+  },
+  {
+    "id": "P05",
+    "path": "prototypes/P05-project-workspace.html",
+    "archive": "archive/P05-project-workspace-v1.html",
+    "status": "candidate",
+    "archiveBytesMatch": true,
+    "gitBlobSha": "3c61a05c0c36c26890383081f35615c0d18ba26d",
+    "limitations": "Reconstruction from register; live browser testing pending"
   }
 ]
