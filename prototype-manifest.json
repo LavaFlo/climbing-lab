@@ -25,5 +25,14 @@
     "originalBytesMatch": false,
     "archiveBytesMatch": true,
     "gitBlobSha": "cc159aec380708fde695bddc0cab6db213ee90bf"
+  },
+  {
+    "id": "P04",
+    "path": "prototypes/P04-climbing-performance.html",
+    "archive": "archive/P04-climbing-performance-v1.html",
+    "status": "candidate",
+    "archiveBytesMatch": true,
+    "gitBlobSha": "3eedeaa32183482f812675955b93780696d6829e",
+    "limitations": "Reconstruction from register; period selector added; browser tests pending"
   }
 ]
