@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P01",
+    "path": "prototypes/P01-exercise-logging-v4.html",
+    "archive": "archive/P01-exercise-logging-v4.html",
+    "status": "visually approved",
+    "originalBytesMatch": true,
+    "archiveBytesMatch": true,
+    "gitBlobSha": "1d430679115e273a197b9231338c57966573940e"
+  },
+  {
+    "id": "P02",
+    "path": "prototypes/P02-adaptive-exercise.html",
+    "archive": "archive/P02-adaptive-exercise.html",
+    "status": "visually approved",
+    "originalBytesMatch": true,
+    "archiveBytesMatch": true,
+    "gitBlobSha": "48ecaab3e85bd36440152e13b8a1a8cb88e963ce"
+  },
+  {
+    "id": "P03",
+    "path": "prototypes/P03-climbing-attempt.html",
+    "archive": "archive/P03-climbing-attempt.html",
+    "status": "candidate",
+    "originalBytesMatch": false,
+    "archiveBytesMatch": true,
+    "gitBlobSha": "cc159aec380708fde695bddc0cab6db213ee90bf"
+  }
+]
